@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name" translatable="false">Lumen Maze</string>
+    <string name="score">SKÓRE</string>
+    <string name="record">REKORD</string>
+    <string name="lives">ŽIVOTY</string>
+    <string name="level">ÚROVEŇ %1$d / %2$d</string>
+    <string name="remaining">ZBÝVÁ %1$d</string>
+    <string name="pause">Pozastavit</string>
+    <string name="resume">Pokračovat</string>
+    <string name="start">Hrát</string>
+    <string name="restart">Hrát znovu</string>
+    <string name="next">Další úroveň</string>
+    <string name="paused">Pozastaveno</string>
+    <string name="lost_life">Sonda zasažena</string>
+    <string name="level_clear">Úroveň dokončena</string>
+    <string name="game_over">Konec hry</string>
+    <string name="won">Mise splněna</string>
+    <string name="intro">Posbírej všechny světelné body. Velký krystal na pár sekund oslabí drony.</string>
+    <string name="pause_hint">Pokračuj od místa, kde jsi skončil.</string>
+    <string name="life_hint">Zbývající body zůstávají v bludišti.</string>
+    <string name="next_hint">V dalším bludišti se drony pohybují rychleji.</string>
+    <string name="result">Skóre %1$d · Rekord %2$d</string>
+    <string name="control_hint">Přejeď prstem nebo použij šipky.</string>
+    <string name="up">Nahoru</string>
+    <string name="down">Dolů</string>
+    <string name="left">Doleva</string>
+    <string name="right">Doprava</string>
+</resources>

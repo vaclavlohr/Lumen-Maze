@@ -1,0 +1,11 @@
+<resources>
+    <style name="LumenTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#96F9D8</item>
+        <item name="android:windowBackground">#10171C</item>
+        <item name="android:statusBarColor">#10171C</item>
+        <item name="android:navigationBarColor">#10171C</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
